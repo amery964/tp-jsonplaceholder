@@ -68,7 +68,7 @@ def exporter_json(lignes, chemin="rapport.json"):
 
 
 def afficher_resume(lignes):
-       # Définition choisie : le plus actif est celui dont les articles
+    # Définition choisie : le plus actif est celui dont les articles
     # ont reçu le plus de commentaires (critère qui départage les utilisateurs,
     # car chacun a le même nombre d'articles, de tâches et d'albums).
     plus_actif = max(lignes, key=lambda l: l["commentaires_recus"])
